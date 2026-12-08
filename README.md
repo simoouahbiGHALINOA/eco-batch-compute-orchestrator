@@ -1,5 +1,7 @@
-# Simon Willison
+# ECO-SYS Batch Compute Orchestrator
 
-![ Simon Willison ](https://github.com/simonw.png?size=200)
+**Domain:** Compute and acceleration
 
-GitHub profile: https://github.com/simonw
+**Project concept:** Explore workload placement, performance telemetry, capacity planning, and CPU/GPU resource orchestration.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
